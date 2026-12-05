@@ -1,0 +1,22 @@
+---
+import Layout from "@layouts/default.astro";
+import { useTranslations } from "@utils/i18n";
+import { themeConfig } from '~/theme.config';
+
+const locale = themeConfig.i18n.defaultLocale;
+const t = useTranslations(locale);
+
+const panelUrl = 'https://repo-update-tracker.app.workbuddy.host/?sharecode=VBIIT7HKHG';
+---
+
+<Layout title={t('nav.updates')} description="GitHub software update tracker" showFooterBanner={false}>
+  <div class="w-full" style="height: calc(100vh - 4rem); min-height: 70vh;">
+    <iframe
+      src={panelUrl}
+      title="GitHub 软件更新追踪"
+      class="h-full w-full border-0"
+      loading="eager"
+      referrerpolicy="no-referrer"
+    ></iframe>
+  </div>
+</Layout>

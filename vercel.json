@@ -1,8 +1,4 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "cleanUrls": true,
-  "rewrites": [
-    { "source": "/updates", "destination": "https://repo-update-tracker.app.workbuddy.host/?sharecode=VBIIT7HKHG" },
-    { "source": "/updates/:path*", "destination": "https://repo-update-tracker.app.workbuddy.host/:path*" }
-  ]
+  "cleanUrls": true
 }
