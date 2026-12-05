@@ -9,6 +9,9 @@ bun.lockb
 .wrangler
 STARDRIVE_AGENT_MODE.md
 
+# Agent handoff notes (local only, never commit)
+.ai/AGENT_HANDOFF.md
+
 # Logs
 logs
 *.log
